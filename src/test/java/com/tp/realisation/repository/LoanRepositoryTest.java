@@ -17,6 +17,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 @DataJpaTest
 class LoanRepositoryTest {
     //test webhook
+    //email test
 
     @Autowired
     private LoanRepository loanRepository;
